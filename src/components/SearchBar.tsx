@@ -9,7 +9,7 @@ function SearchBar({ value, onChange }: SearchBarProps) {
       <input
         className="search-input"
         type="text"
-        placeholder="Placeholder"
+        placeholder="Введите название или ключевое слово..."
         value={value}
         onChange={(e) => onChange(e.target.value)}
       />

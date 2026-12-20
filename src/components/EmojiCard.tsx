@@ -1,15 +1,15 @@
-import type { EmojiItem } from "../data/emojis";
+import type { IEmojiItem } from "../api/emojiApi";
 
 type EmojiCardProps = {
-  item: EmojiItem;
+  item: IEmojiItem;
 };
 
 function EmojiCard({ item }: EmojiCardProps) {
   return (
     <article className="emoji-card">
-      <div className="emoji-symbol">{item.symbol}</div>
+      <div className="emoji-symbol">{item.emoji}</div>
       <h2 className="emoji-title">{item.title}</h2>
-      <p className="emoji-keywords">{item.keywords.join(", ")}</p>
+      <p className="emoji-keywords">{item.keywords}</p>
     </article>
   );
 }

@@ -1,13 +1,13 @@
-import type { EmojiItem } from "../data/emojis";
+import type { IEmojiItem } from "../api/emojiApi";
 import EmojiCard from "./EmojiCard";
 
 type EmojiGridProps = {
-  items: EmojiItem[];
+  items: IEmojiItem[];
 };
 
 function EmojiGrid({ items }: EmojiGridProps) {
   if (items.length === 0) {
-    return <p className="empty-message">Ничего не найдено</p>;
+    return <p className="empty-message">Эмодзи не найдены</p>;
   }
 
   return (
